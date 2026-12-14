@@ -8,7 +8,6 @@ import * as testHelper from '../../test/helper/test-helper'
 import { RecordTransition } from './record-transition'
 import { PromiseDelay } from '../../utils/utils';
 
-
 function expectedBroadcastMessage (version: number) {
   const message: any = Object.assign({}, M.recordUpdate, { version })
   // M.recordUpdate gains a correlationId key from earlier transitions; it is
